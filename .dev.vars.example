@@ -10,9 +10,11 @@ ALLOWED_USERS=
 # Operator wallet encryption key (any 32+ char random string)
 WALLET_ENCRYPTION_KEY=
 
-# AI
-OPENROUTER_API_KEY=
-OPENAI_API_KEY=
+# AI (OpenAI-compatible endpoint; provider/model come from wrangler.toml [vars])
+AI_API_KEY=
+
+# Public origin used for payment links (optional; defaults to the workers.dev URL)
+PUBLIC_BASE_URL=
 
 # Admin bearer token for /admin/* endpoints
-ADMIN_API_KEY=
+API_KEY=
